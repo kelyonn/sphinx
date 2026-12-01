@@ -3,7 +3,7 @@
 %
 
 \NeedsTeXFormat{LaTeX2e}[1995/12/01]
-\ProvidesClass{sphinxhowto}[2019/12/01 v2.3.0 Document class (Sphinx howto)]
+\ProvidesClass{sphinxhowto}[2026/12/01 v9.3.0 Document class (Sphinx howto)]
 
 % 'oneside' option overriding the 'twoside' default
 \newif\if@oneside
@@ -44,7 +44,7 @@
 \newcommand{\sphinxmaketitle}{%
   \noindent\rule{\linewidth}{1pt}\par
     \begingroup % for PDF information dictionary
-       \def\endgraf{ }\def\and{\& }%
+       \def\endgraf{ }\def\and{; }%
        \pdfstringdefDisableCommands{\def\\{, }}% overwrite hyperref setup
        \hypersetup{pdfauthor={\@author}, pdftitle={\@title}}%
     \endgroup

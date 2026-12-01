@@ -7,6 +7,11 @@ Dependencies
 Incompatible changes
 --------------------
 
+* #6897: LaTeX: separate the authors in the PDF metadata with ``;`` instead
+  of ``&`` when ``\and`` is used in :confval:`latex_documents`, as hyperref
+  does with its ``pdfusetitle`` option.
+  Patch by Kalyan.
+
 Deprecated
 ----------
 

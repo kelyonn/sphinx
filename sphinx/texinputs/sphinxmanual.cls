@@ -3,7 +3,7 @@
 %
 
 \NeedsTeXFormat{LaTeX2e}[1995/12/01]
-\ProvidesClass{sphinxmanual}[2019/12/01 v2.3.0 Document class (Sphinx manual)]
+\ProvidesClass{sphinxmanual}[2026/12/01 v9.3.0 Document class (Sphinx manual)]
 
 % chapters starting at odd pages (overridden by 'openany' document option)
 \PassOptionsToClass{openright}{\sphinxdocclass}
@@ -53,7 +53,7 @@
     \let\footnoterule\relax
     \noindent\rule{\textwidth}{1pt}\par
       \begingroup % for PDF information dictionary
-       \def\endgraf{ }\def\and{\& }%
+       \def\endgraf{ }\def\and{; }%
        \pdfstringdefDisableCommands{\def\\{, }}% overwrite hyperref setup
        \hypersetup{pdfauthor={\@author}, pdftitle={\@title}}%
       \endgroup
